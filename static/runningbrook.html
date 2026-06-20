@@ -1,0 +1,168 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Running Brook Camps — Summer Adventures in Waltham, MA</title>
+  <style>
+    :root {
+      --green-900: #14361f;
+      --green-700: #1f5132;
+      --green-500: #2f7d4f;
+      --sun: #f3b13b;
+      --cream: #f6f4ec;
+      --ink: #20281f;
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body { font-family: "Segoe UI", system-ui, -apple-system, Roboto, sans-serif; color: var(--ink); background: var(--cream); }
+    a { color: inherit; text-decoration: none; }
+
+    /* Header / nav */
+    header {
+      position: sticky; top: 0; z-index: 10;
+      display: flex; align-items: center; justify-content: space-between;
+      padding: 0.9rem 2rem; background: var(--green-900); color: var(--cream);
+      box-shadow: 0 2px 10px rgba(0,0,0,0.2);
+    }
+    .brand { display: flex; align-items: center; gap: 0.6rem; font-weight: 700; font-size: 1.25rem; }
+    .brand .logo { font-size: 1.6rem; }
+    nav ul { display: flex; gap: 1.6rem; list-style: none; font-weight: 500; }
+    nav a:hover { color: var(--sun); }
+    .btn {
+      display: inline-block; background: var(--sun); color: var(--green-900);
+      font-weight: 700; padding: 0.6rem 1.2rem; border-radius: 999px;
+      transition: transform .1s ease;
+    }
+    .btn:hover { transform: translateY(-2px); }
+
+    /* Hero */
+    .hero {
+      position: relative; min-height: 64vh; display: flex; flex-direction: column;
+      align-items: flex-start; justify-content: center; gap: 1.2rem;
+      padding: 4rem 2rem; color: var(--cream);
+      background:
+        linear-gradient(120deg, rgba(20,54,31,0.85), rgba(47,125,79,0.55)),
+        radial-gradient(circle at 80% 20%, rgba(243,177,59,0.5), transparent 45%),
+        var(--green-700);
+    }
+    .hero h1 { font-size: clamp(2rem, 5vw, 3.6rem); max-width: 18ch; line-height: 1.05; }
+    .hero p { font-size: 1.2rem; max-width: 46ch; opacity: 0.95; }
+    .hero .accred { font-size: 0.85rem; opacity: 0.85; margin-top: 0.5rem; }
+
+    /* Sections */
+    section { padding: 3.5rem 2rem; max-width: 1100px; margin: 0 auto; }
+    h2 { font-size: 2rem; color: var(--green-700); margin-bottom: 1.4rem; }
+    .programs { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 1.4rem; }
+    .card {
+      background: #fff; border-radius: 16px; padding: 1.5rem; box-shadow: 0 6px 18px rgba(20,54,31,0.08);
+      border-top: 5px solid var(--green-500); transition: transform .12s ease;
+    }
+    .card:hover { transform: translateY(-4px); }
+    .card .emoji { font-size: 2rem; }
+    .card h3 { margin: 0.6rem 0 0.4rem; color: var(--green-900); }
+    .card .grades { font-size: 0.85rem; color: var(--green-500); font-weight: 600; }
+    .card p { font-size: 0.95rem; margin-top: 0.5rem; color: #4a554a; }
+
+    .info { background: var(--green-900); color: var(--cream); }
+    .info-inner { max-width: 1100px; margin: 0 auto; display: grid; grid-template-columns: repeat(auto-fit,minmax(200px,1fr)); gap: 2rem; }
+    .info h2 { color: var(--sun); }
+    .info ul { list-style: none; line-height: 1.9; }
+
+    footer { background: #0e2616; color: #b9c9bd; padding: 2rem; text-align: center; font-size: 0.9rem; }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="brand"><span class="logo">🏕️</span> Running Brook Camps</div>
+    <nav>
+      <ul>
+        <li><a href="#programs">Programs</a></li>
+        <li><a href="#sessions">Sessions &amp; Tuition</a></li>
+        <li><a href="#about">About</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </nav>
+    <a class="btn" href="#register">Register</a>
+  </header>
+
+  <div class="hero">
+    <h1>Where summer adventures begin.</h1>
+    <p>Twenty-five years of safe, non-competitive fun in Waltham, MA — for kids
+       from preschool through high school.</p>
+    <a class="btn" href="#register">Start Registration</a>
+    <div class="accred">ACA accredited · Massachusetts Camping Association member</div>
+  </div>
+
+  <section id="programs">
+    <h2>Our Four Programs</h2>
+    <div class="programs">
+      <div class="card">
+        <div class="emoji">☀️</div>
+        <h3>Day Camp</h3>
+        <div class="grades">Age 3.5 – completed 6th grade</div>
+        <p>Swimming, arts, games, archery, challenge course, and STEAM on our campus.</p>
+      </div>
+      <div class="card">
+        <div class="emoji">🧭</div>
+        <h3>Adventures</h3>
+        <div class="grades">Completed grades 4–8</div>
+        <p>Day trips and overnight camping across New England — Excursions, Trekkers, Voyagers &amp; Arts Away.</p>
+      </div>
+      <div class="card">
+        <div class="emoji">🎨</div>
+        <h3>Creative Arts</h3>
+        <div class="grades">Completed grades 3–8</div>
+        <p>Ceramics, music, performance, puppetry, and visual arts in our arts center.</p>
+      </div>
+      <div class="card">
+        <div class="emoji">⭐</div>
+        <h3>Leadership Training</h3>
+        <div class="grades">Completed grades 7–9</div>
+        <p>A structured, two-summer leadership progression for teens who love mentoring.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="info" id="sessions">
+    <div class="info-inner">
+      <div>
+        <h2>2026 Sessions</h2>
+        <ul>
+          <li>Session 1 · June 22 – July 2</li>
+          <li>Session 2 · July 6 – July 17</li>
+          <li>Session 3 · July 20 – July 31</li>
+          <li>Session 4 · August 3 – August 14</li>
+          <li>WOW Week · August 17 – August 21</li>
+        </ul>
+      </div>
+      <div id="register">
+        <h2>Registration</h2>
+        <ul>
+          <li>$50 registration fee per child</li>
+          <li>$300 deposit per two-week session</li>
+          <li>Multi-session &amp; sibling discounts</li>
+          <li><strong>Open now</strong> for summer 2026</li>
+        </ul>
+      </div>
+      <div id="about">
+        <h2>About Us</h2>
+        <ul>
+          <li>25+ years of camp tradition</li>
+          <li>Safety &amp; fun, always non-competitive</li>
+          <li>Preschool through high school</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <footer id="contact">
+    Running Brook Camps · 785 Beaver Street, Waltham, MA 02452 · 781-314-0994 ·
+    runningbrookcamp@chch.org<br />
+    <em>Demo site — not affiliated with the real Running Brook Camps.</em>
+  </footer>
+
+  <!-- Voice concierge widget — default size, auto-docks bottom-right. -->
+  <elevenlabs-convai agent-id="agent_4901kvc2wvebfzpbqnpe5t49r3p4"></elevenlabs-convai>
+  <script src="https://unpkg.com/@elevenlabs/convai-widget-embed" async></script>
+</body>
+</html>

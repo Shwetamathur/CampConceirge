@@ -1,0 +1,32 @@
+# --- Secrets / environment ---
+.env
+.env.*
+!.env.example
+
+# --- Python ---
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+*.egg-info/
+build/
+dist/
+
+# --- Logs / runtime artifacts ---
+*.log
+uvicorn.out.log
+uvicorn.err.log
+
+# --- Playwright / browser driving artifacts ---
+.playwright-mcp/
+*.png
+
+# --- OS / editor ---
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
